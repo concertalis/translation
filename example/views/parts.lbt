@@ -1,0 +1,10 @@
+@import viewmodels.Page
+@template Parts(page: Page)
+<p>@for part in page.LinkParts
+@if part.Arg == "guide"
+<a href="/guide">{{ part.Text }}</a>{{- "" -}}
+@else
+{{- part.Text -}}
+@end
+@end
+</p>

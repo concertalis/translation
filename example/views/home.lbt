@@ -1,0 +1,3 @@
+@import viewmodels.Page
+@template Home(page: Page)
+<p>{{ page.Before }}<a href="/guide">{{ page.LinkLabel }}</a>{{ page.After }}</p>

@@ -1,0 +1,29 @@
+# Translation
+
+> Translation is a Go library for turning a message key and named arguments into text in the user's language: catalogs, plurals, fallback chains and request language selection. It works without the framework distribution, an LLM, MCP, a network connection or telemetry.
+
+Source and full docs: https://github.com/concertalis/translation
+
+## Status
+
+Implemented. The public contract is accepted in [ADR 0001](https://concertalis.github.io/translation/adr/0001-public-contract/) and the [guide](https://concertalis.github.io/translation/guide/) shows the smallest useful program.
+
+## Module
+
+- `github.com/concertalis/translation`: a Go library. Requires Go 1.27 or later. The root module imports only the standard library and has no third-party module dependencies. An example sign-up module lives in `example/`.
+
+## Check and verify
+
+```sh
+xdrun ci
+```
+
+`xdrun ci` runs formatting, static analysis, linting, tests, build, security, vulnerabilities, and the docs build.
+
+## Docs
+
+- [Home](https://concertalis.github.io/translation/): documentation home.
+- [Guide](https://concertalis.github.io/translation/guide/): catalogs, messages, plurals, languages, negotiation, templates and examples.
+- [Markdown guide](https://concertalis.github.io/translation/markdown/): markdown and house formatting sample.
+- [Glossary](https://concertalis.github.io/translation/glossary/): terms used by the project.
+- [ADR 0001](https://concertalis.github.io/translation/adr/0001-public-contract/): the accepted public contract.

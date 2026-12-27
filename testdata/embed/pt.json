@@ -1,0 +1,8 @@
+{
+  "schema": "concertalis.translation/v1",
+  "language": "pt",
+  "messages": {
+    "app.greeting": "Olá, {name}!",
+    "app.items": "{count, plural, one {# item} many {# itens} other {# itens}}"
+  }
+}

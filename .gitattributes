@@ -1,0 +1,16 @@
+# Default: LF in the repo and in working trees on every OS.
+* text=auto eol=lf
+
+# Windows-only scripts stay CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Generated and embedded files are compared byte for byte.
+plural_tables.go text eol=lf
+likely_script.go text eol=lf
+internal/cldrgen/testdata/** text eol=lf
+testdata/** text eol=lf
+third_party/unicode/** text eol=lf
+example/catalogs/** text eol=lf
+example/views/** text eol=lf

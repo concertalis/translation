@@ -1,0 +1,18 @@
+{
+  "schema": "concertalis.translation/v1",
+  "language": "en",
+  "messages": {
+    "app.greeting": "Hello, {name}!",
+    "app.inbox": "{count, plural, =0 {No messages} one {# message} other {# messages}}",
+    "app.place": "{place, ordinal, one {#st} two {#nd} few {#rd} other {#th}} place",
+    "app.you": "You finished in {place}.",
+    "docs.read": "Read the {guide} for details.",
+    "form.email": "Email address",
+    "form.age": "Age",
+    "form.submit": "Submit",
+    "validator.required": "This field is required.",
+    "validator.presence": "This field is required.",
+    "validator.length": "Use between {min} and {max} characters.",
+    "validator.enum": "Choose one of: {value}."
+  }
+}

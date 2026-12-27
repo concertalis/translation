@@ -1,0 +1,6 @@
+github.com/concertalis/forms v0.1.0 h1:0iDzBhWI9LKDGwFjT8C0OHidwzp4Jy21KpAxcol9Fes=
+github.com/concertalis/forms v0.1.0/go.mod h1:baquaFYnzOcZfis1iaTyrR8cygUPhXHvBVpHmr8NSQk=
+github.com/concertalis/libretto v0.2.0 h1:l1+CBlFUws+7qlzxjfHqIA+gqYUDqgO974BP9DOzWSY=
+github.com/concertalis/libretto v0.2.0/go.mod h1:R0ucF6JznbEyAxSlhK0e8lIIGbN5OCFi/cVW/pK8Zwg=
+github.com/concertalis/validator v0.2.0 h1:ObCJ2q/1aEgMq1G1PGZ4uQ5uNf6h8FN8j/H4QN8Aplo=
+github.com/concertalis/validator v0.2.0/go.mod h1:xcaLvlZjUwbTuBCCwZ9+Ku8K1B4ARBvgtjh66Huk2Jg=

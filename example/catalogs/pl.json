@@ -1,0 +1,18 @@
+{
+  "schema": "concertalis.translation/v1",
+  "language": "pl",
+  "messages": {
+    "app.greeting": "Cześć, {name}!",
+    "app.inbox": "{count, plural, =0 {Brak wiadomości} one {# wiadomość} few {# wiadomości} many {# wiadomości} other {# wiadomości}}",
+    "app.place": "{place, ordinal, other {#.}} miejsce",
+    "app.you": "Zająłeś {place}.",
+    "docs.read": "Szczegóły znajdziesz w: {guide}.",
+    "form.email": "Adres e-mail",
+    "form.age": "Wiek",
+    "form.submit": "Wyślij",
+    "validator.required": "To pole jest wymagane.",
+    "validator.presence": "To pole jest wymagane.",
+    "validator.length": "Użyj od {min} do {max} znaków.",
+    "validator.enum": "Wybierz jedną z opcji: {value}."
+  }
+}
